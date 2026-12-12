@@ -69,6 +69,15 @@ https://github.com/senanurbalcioglu/ev_fiyat_tahmini
 
 Deneysel sonuçlara göre Random Forest modeli seçilmiştir.
 
+### Veri Setinin İndirilmesi
+
+Veri seti aşağıdaki GitHub deposundan temin edilebilir:
+
+https://github.com/senanurbalcioglu/ev_fiyat_tahmini
+
+Depoda bulunan istanbul.csv dosyasını indirerek
+proje klasörüne yerleştirin.
+
 ## 7. Kurulum
 
 Projeyi çalıştırmak için Python 3.14 ve gerekli Python
